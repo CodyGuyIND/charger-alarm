@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Charger Alarm</string>
+
+    <string name="arm">Arm</string>
+    <string name="disarm">Disarm</string>
+    <string name="armed">Armed! Nobody touches this charger now 😎</string>
+    <string name="disarmed">Disarmed. Charger is free to go.</string>
+    <string name="plug_in_first">Plug in the charger first, hero. Then arm me.</string>
+    <string name="service_start_failed">Could not start the alarm service.</string>
+    <string name="notif_warn">⚠ Notifications are OFF — allow them or the siren may not start when the charger is unplugged. (Settings → Apps → Charger Alarm → Notifications)</string>
+    <string name="battery_warn">⚠ Battery optimization is ON — the phone may kill the alarm service in the background and the siren will not sound. Fix: Settings → Apps → Charger Alarm → Battery → Unrestricted. (Xiaomi/Vivo/Oppo: also allow Autostart.)</string>
+    <string name="battery_opt_title">Let me stay awake? 😴</string>
+    <string name="battery_opt_message">If the phone kills me in the background to save battery, the siren will sleep through the theft. Choose "Allow" / "Don\'t optimize" on the next screen — I promise to behave.</string>
+    <string name="battery_opt_open">Open settings</string>
+    <string name="battery_opt_later">Later</string>
+    <string name="test_siren">TEST SIREN (5s)</string>
+    <string name="log_label">Event log — screenshot this if it fails:</string>
+
+    <string name="status_armed_charging">Status: ARMED — charging, guard on duty 🕵️</string>
+    <string name="status_armed">Status: Armed — watching the charger 👀</string>
+    <string name="status_charging">Status: Charging — not armed</string>
+    <string name="status_disarmed">Status: Disarmed</string>
+
+    <string name="instructions">How it works:\n\n1. Plug in the charger — the alarm arms itself automatically.\n\n2. If anyone unplugs the charger while the phone is locked, a loud siren starts.\n\n3. The siren stops ONLY when you unlock the phone. There is no stop button, and the volume buttons do nothing while the alarm is sounding.\n\n4. Unplugging while the phone is already unlocked just disarms it silently — that is the owner.</string>
+
+    <string name="notif_armed">Alarm armed — unplug me while locked and I will scream!</string>
+
+    <string name="channel_monitor_name">Alarm armed</string>
+    <string name="channel_monitor_desc">Persistent notification shown while the charger alarm is armed.</string>
+    <string name="channel_alarm_name">Alarm sounding</string>
+    <string name="channel_alarm_desc">Urgent alarm notification when the charger is disconnected while locked.</string>
+
+    <string name="alarm_title">🚨 BUSTED! Nice try, charger thief! 🚨</string>
+    <string name="alarm_message">Oops! You unplugged the wrong phone, genius. This siren stops only when %1$s unlocks it. Smile, everyone is watching! 📸</string>
+    <string name="alarm_hint">Unlock the phone to stop the siren (if it is really yours!)</string>
+    <string name="alarm_replug_message">Too late, buddy! Plugging it back will not save you now 😂 Siren stays ON!</string>
+    <string name="owner_name_title">Your name, boss?</string>
+    <string name="owner_name_message">Your name will flash on the alarm screen — so the thief knows exactly who to beg for mercy.</string>
+    <string name="owner_name_hint">e.g. Alex</string>
+    <string name="owner_name_empty">Come on, type a name!</string>
+    <string name="owner_label">Owner: %1$s</string>
+    <string name="change_name">Change name</string>
+    <string name="save">Save</string>
+</resources>

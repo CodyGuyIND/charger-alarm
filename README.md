@@ -1,5 +1,13 @@
 # Charger Alarm
 
+## ▶ Watch the tutorial
+
+
+
+https://github.com/user-attachments/assets/5df7c248-1e28-459a-a6cc-271339830033
+
+
+
 Someone unplugs your charging phone while it is locked? **SIREN.**
 Loud, funny, and it only stops when *you* unlock the phone.
 
